@@ -1,0 +1,10 @@
+{
+  "version": "V47.45",
+  "date": "2026-12-13",
+  "notes": "Version de départ du dépôt.",
+  "fichiers": {
+    "ecran.html": "e40c319abd62fc40013a1fc585108fd3eef93d91fec6920532adec7c53c26ed0",
+    "sw.js": "dbe4825158c75f34ed529ec43a7089281399bbd978e1294e98f500fe06b3af78",
+    "server.ps1": "b146b09ee25d99030c8f9abdc04af4533725ac31b13ce98e4faef0a82e65ada5"
+  }
+}
